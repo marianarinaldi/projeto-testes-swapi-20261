@@ -1,0 +1,25 @@
+{
+  "name": "projeto-testes-swapi-20261",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marianarinaldi/projeto-testes-swapi-20261.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/marianarinaldi/projeto-testes-swapi-20261/issues"
+  },
+  "homepage": "https://github.com/marianarinaldi/projeto-testes-swapi-20261#readme",
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "supertest": "^7.2.2"
+  }
+}
